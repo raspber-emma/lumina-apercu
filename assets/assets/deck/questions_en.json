@@ -1,86 +1,306 @@
 {
-  "_comment": "PLACEHOLDER : questions factices en attendant les vraies questions du jeu Sous la Surface (à fournir par Lumina Mastery). Garder des identifiants stables.",
-  "placeholder": true,
+  "_comment": "Paquet Sous la Surface de l'app : 30 questions et 20 défis du jour, proposés par Lumina Companion (à valider par Lumina Mastery). Identifiants stables, identiques dans chaque langue.",
+  "placeholder": false,
   "cards": [
     {
       "id": "q01",
-      "text": "[PLACEHOLDER] What small moment from this week would you like to keep?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Which little moment from this week would you like to keep close?"
     },
     {
       "id": "q02",
-      "text": "[PLACEHOLDER] What gives you momentum right now?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "What made you smile recently, when you weren't expecting it?"
     },
     {
       "id": "q03",
-      "text": "[PLACEHOLDER] What conversation would you like to have soon?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "What would you like to say thank you for today?"
     },
     {
       "id": "q04",
-      "text": "[PLACEHOLDER] Which place feels most like you?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Which smell takes you straight back to a happy memory?"
     },
     {
       "id": "q05",
-      "text": "[PLACEHOLDER] What have you learned from someone close to you?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "What is the kindest thing someone has ever done for you?"
     },
     {
       "id": "q06",
-      "text": "[PLACEHOLDER] Which habit would you like to keep for a long time?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Which dish best tells the story of your family?"
     },
     {
       "id": "q07",
-      "text": "[PLACEHOLDER] What makes you smile for no reason?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Which saying from your parents or grandparents still stays with you?"
     },
     {
       "id": "q08",
-      "text": "[PLACEHOLDER] Which memory often comes back to visit you?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Which place from your childhood would you like to see again?"
     },
     {
       "id": "q09",
-      "text": "[PLACEHOLDER] What would you say to the person you were five years ago?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Which tradition would you like to pass on?"
     },
     {
       "id": "q10",
-      "text": "[PLACEHOLDER] What deserves more room in your days?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Which song always makes you think of home?"
     },
     {
       "id": "q11",
-      "text": "[PLACEHOLDER] Which season feels like you today?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Who does you good just by being there?"
     },
     {
       "id": "q12",
-      "text": "[PLACEHOLDER] Which compliment have you never dared to give?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Which conversation would you like to have soon?"
     },
     {
       "id": "q13",
-      "text": "[PLACEHOLDER] What are you curious about right now?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Who do you often think of without telling them?"
     },
     {
       "id": "q14",
-      "text": "[PLACEHOLDER] Which object tells a story about you?"
+      "kind": "question",
+      "family": "lien",
+      "text": "What do you think the people close to you appreciate about you?"
     },
     {
       "id": "q15",
-      "text": "[PLACEHOLDER] What promise would you like to make to yourself?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Who taught you something important without realising it?"
     },
     {
       "id": "q16",
-      "text": "[PLACEHOLDER] What does silence bring you?"
+      "kind": "question",
+      "family": "elan",
+      "text": "What is giving you momentum right now?"
     },
     {
       "id": "q17",
-      "text": "[PLACEHOLDER] Who would you like to thank?"
+      "kind": "question",
+      "family": "elan",
+      "text": "What small step could you take tomorrow towards a project you care about?"
     },
     {
       "id": "q18",
-      "text": "[PLACEHOLDER] What feels lighter than before?"
+      "kind": "question",
+      "family": "elan",
+      "text": "What did you learn this year that you're proud of?"
     },
     {
       "id": "q19",
-      "text": "[PLACEHOLDER] Which dream are you keeping for later?"
+      "kind": "question",
+      "family": "elan",
+      "text": "If you had a completely free day, what would you do?"
     },
     {
       "id": "q20",
-      "text": "[PLACEHOLDER] What would you like people to know about you without having to say it?"
+      "kind": "question",
+      "family": "elan",
+      "text": "Which childhood dream still has a little place in you?"
+    },
+    {
+      "id": "q21",
+      "kind": "question",
+      "family": "profond",
+      "text": "What is hiding beneath your mood today?"
+    },
+    {
+      "id": "q22",
+      "kind": "question",
+      "family": "profond",
+      "text": "What do you really need right now?"
+    },
+    {
+      "id": "q23",
+      "kind": "question",
+      "family": "profond",
+      "text": "What would you like to leave behind this season?"
+    },
+    {
+      "id": "q24",
+      "kind": "question",
+      "family": "profond",
+      "text": "When do you feel most like yourself?"
+    },
+    {
+      "id": "q25",
+      "kind": "question",
+      "family": "profond",
+      "text": "Which small fear would you like to tame?"
+    },
+    {
+      "id": "q26",
+      "kind": "question",
+      "family": "profond",
+      "text": "What always helps you slow down when everything moves too fast?"
+    },
+    {
+      "id": "q27",
+      "kind": "question",
+      "family": "profond",
+      "text": "Which of your qualities do you rarely acknowledge out loud?"
+    },
+    {
+      "id": "q28",
+      "kind": "question",
+      "family": "profond",
+      "text": "What matters more to you today than five years ago?"
+    },
+    {
+      "id": "q29",
+      "kind": "question",
+      "family": "profond",
+      "text": "What advice would you give to the person you were a year ago?"
+    },
+    {
+      "id": "q30",
+      "kind": "question",
+      "family": "profond",
+      "text": "For you, what makes a good day?"
+    },
+    {
+      "id": "d01",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Send a kind message to someone you haven't written to in a long time."
+    },
+    {
+      "id": "d02",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Take three photos of simple things that make you smile today."
+    },
+    {
+      "id": "d03",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Eat a piece of fruit slowly, with no screen."
+    },
+    {
+      "id": "d04",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Write down three things you like about yourself."
+    },
+    {
+      "id": "d05",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Walk for ten minutes, listening to the sounds around you."
+    },
+    {
+      "id": "d06",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Tidy just one small corner: a drawer, a shelf or a bag."
+    },
+    {
+      "id": "d07",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Ask someone close to you to share a childhood memory."
+    },
+    {
+      "id": "d08",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Learn a Creole expression and slip it into a conversation."
+    },
+    {
+      "id": "d09",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Listen all the way through to a song that brings back a good memory."
+    },
+    {
+      "id": "d10",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Give someone a sincere compliment."
+    },
+    {
+      "id": "d11",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Drink a glass of water while looking out of the window, doing nothing else."
+    },
+    {
+      "id": "d12",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Write down one small win from today, even a tiny one."
+    },
+    {
+      "id": "d13",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Cook or taste a dish from your childhood."
+    },
+    {
+      "id": "d14",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Spend five minutes outside looking at the sky."
+    },
+    {
+      "id": "d15",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Thank someone for something they do that usually goes unnoticed."
+    },
+    {
+      "id": "d16",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Have a whole meal without your phone."
+    },
+    {
+      "id": "d17",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Draw something, even clumsily, just for fun."
+    },
+    {
+      "id": "d18",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Check in on an elder in your family or neighbourhood."
+    },
+    {
+      "id": "d19",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Pick one thing you keep putting off and do just the first step."
+    },
+    {
+      "id": "d20",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Give yourself two minutes of silence, eyes closed."
     }
   ]
 }

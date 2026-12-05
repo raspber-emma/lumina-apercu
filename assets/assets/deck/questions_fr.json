@@ -1,86 +1,306 @@
 {
-  "_comment": "PLACEHOLDER : questions factices en attendant les vraies questions du jeu Sous la Surface (à fournir par Lumina Mastery). Garder des identifiants stables.",
-  "placeholder": true,
+  "_comment": "Paquet Sous la Surface de l'app : 30 questions et 20 défis du jour, proposés par Lumina Companion (à valider par Lumina Mastery). Identifiants stables, identiques dans chaque langue.",
+  "placeholder": false,
   "cards": [
     {
       "id": "q01",
-      "text": "[PLACEHOLDER] Quel petit moment de la semaine aimeriez-vous garder ?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Quel petit moment de cette semaine aimeriez-vous garder précieusement ?"
     },
     {
       "id": "q02",
-      "text": "[PLACEHOLDER] Qu'est-ce qui vous donne de l'élan en ce moment ?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Qu'est-ce qui vous a fait sourire récemment, sans que vous vous y attendiez ?"
     },
     {
       "id": "q03",
-      "text": "[PLACEHOLDER] Quelle conversation aimeriez-vous avoir bientôt ?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Pour quoi aimeriez-vous dire merci aujourd'hui ?"
     },
     {
       "id": "q04",
-      "text": "[PLACEHOLDER] Quel lieu vous ressemble le plus ?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Quelle odeur vous ramène tout de suite à un bon souvenir ?"
     },
     {
       "id": "q05",
-      "text": "[PLACEHOLDER] Qu'avez-vous appris de quelqu'un de proche ?"
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Quelle est la plus belle chose que quelqu'un ait faite pour vous ?"
     },
     {
       "id": "q06",
-      "text": "[PLACEHOLDER] Quelle habitude aimeriez-vous garder longtemps ?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Quel plat raconte le mieux votre famille ?"
     },
     {
       "id": "q07",
-      "text": "[PLACEHOLDER] Qu'est-ce qui vous fait sourire sans raison ?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Quelle phrase de vos parents ou grands-parents vous accompagne encore ?"
     },
     {
       "id": "q08",
-      "text": "[PLACEHOLDER] Quel souvenir revient souvent vous visiter ?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Quel lieu de votre enfance aimeriez-vous revoir ?"
     },
     {
       "id": "q09",
-      "text": "[PLACEHOLDER] Que diriez-vous à la personne que vous étiez il y a cinq ans ?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Quelle tradition aimeriez-vous transmettre ?"
     },
     {
       "id": "q10",
-      "text": "[PLACEHOLDER] Qu'est-ce qui mérite plus de place dans vos journées ?"
+      "kind": "question",
+      "family": "racines",
+      "text": "Quelle chanson vous fait toujours penser à chez vous ?"
     },
     {
       "id": "q11",
-      "text": "[PLACEHOLDER] Quelle saison vous ressemble aujourd'hui ?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Qui vous fait du bien simplement par sa présence ?"
     },
     {
       "id": "q12",
-      "text": "[PLACEHOLDER] Quel compliment n'avez-vous jamais osé faire ?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Quelle conversation aimeriez-vous avoir bientôt ?"
     },
     {
       "id": "q13",
-      "text": "[PLACEHOLDER] Qu'est-ce qui vous rend curieuse ou curieux en ce moment ?"
+      "kind": "question",
+      "family": "lien",
+      "text": "À qui pensez-vous souvent sans le lui dire ?"
     },
     {
       "id": "q14",
-      "text": "[PLACEHOLDER] Quel objet raconte une histoire sur vous ?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Selon vous, qu'est-ce que vos proches apprécient chez vous ?"
     },
     {
       "id": "q15",
-      "text": "[PLACEHOLDER] Quelle promesse aimeriez-vous vous faire ?"
+      "kind": "question",
+      "family": "lien",
+      "text": "Qui vous a appris quelque chose d'important sans le savoir ?"
     },
     {
       "id": "q16",
-      "text": "[PLACEHOLDER] Qu'est-ce que le silence vous apporte ?"
+      "kind": "question",
+      "family": "elan",
+      "text": "Qu'est-ce qui vous donne de l'élan en ce moment ?"
     },
     {
       "id": "q17",
-      "text": "[PLACEHOLDER] Quelle personne aimeriez-vous remercier ?"
+      "kind": "question",
+      "family": "elan",
+      "text": "Quel petit pas pourriez-vous faire demain vers un projet qui vous tient à cœur ?"
     },
     {
       "id": "q18",
-      "text": "[PLACEHOLDER] Qu'est-ce qui vous semble plus léger qu'avant ?"
+      "kind": "question",
+      "family": "elan",
+      "text": "Qu'avez-vous appris cette année dont vous êtes fier ou fière ?"
     },
     {
       "id": "q19",
-      "text": "[PLACEHOLDER] Quel rêve gardez-vous pour plus tard ?"
+      "kind": "question",
+      "family": "elan",
+      "text": "Si vous aviez une journée entièrement libre, que feriez-vous ?"
     },
     {
       "id": "q20",
-      "text": "[PLACEHOLDER] Qu'aimeriez-vous que l'on sache de vous sans avoir à le dire ?"
+      "kind": "question",
+      "family": "elan",
+      "text": "Quel rêve d'enfant garde encore une petite place en vous ?"
+    },
+    {
+      "id": "q21",
+      "kind": "question",
+      "family": "profond",
+      "text": "Qu'est-ce qui se cache sous votre humeur d'aujourd'hui ?"
+    },
+    {
+      "id": "q22",
+      "kind": "question",
+      "family": "profond",
+      "text": "De quoi avez-vous vraiment besoin en ce moment ?"
+    },
+    {
+      "id": "q23",
+      "kind": "question",
+      "family": "profond",
+      "text": "Qu'aimeriez-vous laisser derrière vous cette saison ?"
+    },
+    {
+      "id": "q24",
+      "kind": "question",
+      "family": "profond",
+      "text": "Quand vous sentez-vous le plus vous-même ?"
+    },
+    {
+      "id": "q25",
+      "kind": "question",
+      "family": "profond",
+      "text": "Quelle petite peur aimeriez-vous apprivoiser ?"
+    },
+    {
+      "id": "q26",
+      "kind": "question",
+      "family": "profond",
+      "text": "Qu'est-ce qui vous pose, à coup sûr, quand tout va trop vite ?"
+    },
+    {
+      "id": "q27",
+      "kind": "question",
+      "family": "profond",
+      "text": "Quelle qualité vous reconnaissez-vous rarement à voix haute ?"
+    },
+    {
+      "id": "q28",
+      "kind": "question",
+      "family": "profond",
+      "text": "Qu'est-ce qui compte plus pour vous aujourd'hui qu'il y a cinq ans ?"
+    },
+    {
+      "id": "q29",
+      "kind": "question",
+      "family": "profond",
+      "text": "Quel conseil donneriez-vous à la personne que vous étiez il y a un an ?"
+    },
+    {
+      "id": "q30",
+      "kind": "question",
+      "family": "profond",
+      "text": "Pour vous, qu'est-ce qui fait une belle journée ?"
+    },
+    {
+      "id": "d01",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Envoyez un message gentil à quelqu'un à qui vous n'avez pas écrit depuis longtemps."
+    },
+    {
+      "id": "d02",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Prenez trois photos de choses simples qui vous font sourire aujourd'hui."
+    },
+    {
+      "id": "d03",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Mangez un fruit en prenant tout votre temps, sans écran."
+    },
+    {
+      "id": "d04",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Écrivez trois choses que vous aimez chez vous."
+    },
+    {
+      "id": "d05",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Marchez dix minutes en écoutant les sons autour de vous."
+    },
+    {
+      "id": "d06",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Rangez un seul petit coin : un tiroir, une étagère ou un sac."
+    },
+    {
+      "id": "d07",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Demandez à un proche de vous raconter un souvenir de son enfance."
+    },
+    {
+      "id": "d08",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Apprenez une expression créole et glissez-la dans une conversation."
+    },
+    {
+      "id": "d09",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Écoutez en entier une chanson qui vous rappelle un bon souvenir."
+    },
+    {
+      "id": "d10",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Faites un compliment sincère à quelqu'un."
+    },
+    {
+      "id": "d11",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Buvez un verre d'eau en regardant par la fenêtre, sans rien faire d'autre."
+    },
+    {
+      "id": "d12",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Notez une petite victoire de la journée, même minuscule."
+    },
+    {
+      "id": "d13",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Cuisinez ou goûtez un plat de votre enfance."
+    },
+    {
+      "id": "d14",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Passez cinq minutes dehors à regarder le ciel."
+    },
+    {
+      "id": "d15",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Remerciez quelqu'un pour une chose qu'il fait sans qu'on la remarque."
+    },
+    {
+      "id": "d16",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Prenez un repas entier sans téléphone."
+    },
+    {
+      "id": "d17",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Dessinez quelque chose, même maladroitement, juste pour le plaisir."
+    },
+    {
+      "id": "d18",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Prenez des nouvelles d'un aîné de votre famille ou de votre quartier."
+    },
+    {
+      "id": "d19",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Choisissez une chose que vous repoussez et faites-en seulement la première étape."
+    },
+    {
+      "id": "d20",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Offrez-vous deux minutes de silence, les yeux fermés."
     }
   ]
 }

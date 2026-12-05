@@ -1,0 +1,306 @@
+{
+  "_comment": "Paquet Sous la Surface de l'app : 30 questions et 20 défis du jour, proposés par Lumina Companion (à valider par Lumina Mastery). Identifiants stables, identiques dans chaque langue. Créole : brouillon à faire relire par un locuteur natif.",
+  "placeholder": false,
+  "cards": [
+    {
+      "id": "q01",
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Ki ti moman di simenn-lasa ou té ké vlé gadé byen séré ?"
+    },
+    {
+      "id": "q02",
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Kisa ki fè-w souri dènyèman, san ou pa té ka atann-ou ?"
+    },
+    {
+      "id": "q03",
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Pou kisa ou té ké vlé di mèsi jodi-la ?"
+    },
+    {
+      "id": "q04",
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Ki lodè ka ramenné-w tousuit asi on bèl souvni ?"
+    },
+    {
+      "id": "q05",
+      "kind": "question",
+      "family": "lumiere",
+      "text": "Ki pli bèl bagay on moun janmen fè pou-w ?"
+    },
+    {
+      "id": "q06",
+      "kind": "question",
+      "family": "racines",
+      "text": "Ki manjé ka rakonté fanmi a-w pli byen ?"
+    },
+    {
+      "id": "q07",
+      "kind": "question",
+      "family": "racines",
+      "text": "Ki pawòl a manman-w, papa-w oben granmoun a-w ki ka akonpangné-w toujou ?"
+    },
+    {
+      "id": "q08",
+      "kind": "question",
+      "family": "racines",
+      "text": "Ki koté a lanfans a-w ou té ké vlé vwè ankò ?"
+    },
+    {
+      "id": "q09",
+      "kind": "question",
+      "family": "racines",
+      "text": "Ki tradisyon ou té ké vlé transmèt ?"
+    },
+    {
+      "id": "q10",
+      "kind": "question",
+      "family": "racines",
+      "text": "Ki chanson ka toujou fè-w sonjé lakay ?"
+    },
+    {
+      "id": "q11",
+      "kind": "question",
+      "family": "lien",
+      "text": "Ki moun ka fè-w dibyen sèlman pas i la ?"
+    },
+    {
+      "id": "q12",
+      "kind": "question",
+      "family": "lien",
+      "text": "Ki konvèsasyon ou té ké vlé ni byento ?"
+    },
+    {
+      "id": "q13",
+      "kind": "question",
+      "family": "lien",
+      "text": "A ki moun ou ka sonjé souvan san di-y sa ?"
+    },
+    {
+      "id": "q14",
+      "kind": "question",
+      "family": "lien",
+      "text": "Dapré-w, kisa moun a-w ka enmé an ou ?"
+    },
+    {
+      "id": "q15",
+      "kind": "question",
+      "family": "lien",
+      "text": "Ki moun aprann-ou on bagay enpòtan san i pa sav ?"
+    },
+    {
+      "id": "q16",
+      "kind": "question",
+      "family": "elan",
+      "text": "Kisa ki ka ba-w lafòs konyéla ?"
+    },
+    {
+      "id": "q17",
+      "kind": "question",
+      "family": "elan",
+      "text": "Ki ti pa ou té pé fè dèmen pou on pwojé ou tjenbé a kè ?"
+    },
+    {
+      "id": "q18",
+      "kind": "question",
+      "family": "elan",
+      "text": "Kisa ou aprann lanné-lasa ou fyè di ?"
+    },
+    {
+      "id": "q19",
+      "kind": "question",
+      "family": "elan",
+      "text": "Si ou té ni on jou lib nèt, kisa ou té ké fè ?"
+    },
+    {
+      "id": "q20",
+      "kind": "question",
+      "family": "elan",
+      "text": "Ki rèv a lanfans ki toujou ni on ti plas an ou ?"
+    },
+    {
+      "id": "q21",
+      "kind": "question",
+      "family": "profond",
+      "text": "Kisa ki kaché anba lidé a-w jodi-la ?"
+    },
+    {
+      "id": "q22",
+      "kind": "question",
+      "family": "profond",
+      "text": "Kisa ou bizwen pou vré konyéla ?"
+    },
+    {
+      "id": "q23",
+      "kind": "question",
+      "family": "profond",
+      "text": "Kisa ou té ké vlé lésé dèyè-w sézon-lasa ?"
+    },
+    {
+      "id": "q24",
+      "kind": "question",
+      "family": "profond",
+      "text": "Ki lè ou ka santi-w pli ou menm ?"
+    },
+    {
+      "id": "q25",
+      "kind": "question",
+      "family": "profond",
+      "text": "Ki ti pè ou té ké vlé apwovwazé ?"
+    },
+    {
+      "id": "q26",
+      "kind": "question",
+      "family": "profond",
+      "text": "Kisa ki ka pozé-w lè tout bagay ka alé twò vit ?"
+    },
+    {
+      "id": "q27",
+      "kind": "question",
+      "family": "profond",
+      "text": "Ki kalité ou pa ka di souvan a vwa wo ou ni ?"
+    },
+    {
+      "id": "q28",
+      "kind": "question",
+      "family": "profond",
+      "text": "Kisa ki ka kontè plis pou-w jodi-la ki i ni senk lanné ?"
+    },
+    {
+      "id": "q29",
+      "kind": "question",
+      "family": "profond",
+      "text": "Ki konsèy ou té ké ba moun-la ou té yé i ni on lanné ?"
+    },
+    {
+      "id": "q30",
+      "kind": "question",
+      "family": "profond",
+      "text": "Pou-w, kisa ki ka fè on bèl jouné ?"
+    },
+    {
+      "id": "d01",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Voyé on mésaj dous ba on moun ou pa ékri dépi lontan."
+    },
+    {
+      "id": "d02",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Pran twa foto a ti bagay senp ki ka fè-w souri jodi-la."
+    },
+    {
+      "id": "d03",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Manjé on fwi dousman, san lékran."
+    },
+    {
+      "id": "d04",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Ékri twa bagay ou enmé an ou."
+    },
+    {
+      "id": "d05",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Maché dis minit é kouté son ki owa-w."
+    },
+    {
+      "id": "d06",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Ranjé on sèl ti koté : on tiwa, on étajè oben on sak."
+    },
+    {
+      "id": "d07",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Mandé on moun a-w rakonté-w on souvni a lanfans a-y."
+    },
+    {
+      "id": "d08",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Aprann on pawòl kréyòl é mété-y adan on konvèsasyon."
+    },
+    {
+      "id": "d09",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Kouté nèt on chanson ki ka fè-w sonjé on bèl moman."
+    },
+    {
+      "id": "d10",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Fè on konpliman sensè ba on moun."
+    },
+    {
+      "id": "d11",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Bwè on vè dlo ka gadé pa finèt-la, san fè ayen dòt."
+    },
+    {
+      "id": "d12",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Ékri on ti viktwa a jouné-la, menm si i piti piti."
+    },
+    {
+      "id": "d13",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Kwit oben gouté on manjé a lanfans a-w."
+    },
+    {
+      "id": "d14",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Pasé senk minit déwò ka gadé syèl-la."
+    },
+    {
+      "id": "d15",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Di mèsi a on moun pou on bagay i ka fè é pon moun pa ka vwè."
+    },
+    {
+      "id": "d16",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Manjé on repa nèt san téléfòn."
+    },
+    {
+      "id": "d17",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Désinen on bagay, menm si sa pa bèl, sèlman pou plézi."
+    },
+    {
+      "id": "d18",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Pran nouvèl a on granmoun adan fanmi a-w oben adan katyé a-w."
+    },
+    {
+      "id": "d19",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Chwazi on bagay ou ka répouzé é fè sèlman prèmyé étap-la."
+    },
+    {
+      "id": "d20",
+      "kind": "challenge",
+      "family": "defi",
+      "text": "Ba kò a-w dé minit silans, zyé fèmé."
+    }
+  ]
+}

@@ -50,9 +50,66 @@
     /* Fond crème (ou encre en sombre) avant la première image Flutter. */
     html, body { margin: 0; background: #F4EEE4; }
     @media (prefers-color-scheme: dark) { html, body { background: #1B1714; } }
+    /* Écran de chargement : Lumi qui flotte, astuces qui défilent. */
+    #lumi-loading {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 18px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #2A2420; text-align: center; padding: 24px;
+      transition: opacity .5s ease;
+    }
+    #lumi-loading img { width: 150px; height: 150px; animation: lumi-float 2.4s ease-in-out infinite; }
+    #lumi-loading .title { font-size: 20px; font-weight: 600; }
+    #lumi-loading .tip { font-size: 15px; max-width: 300px; min-height: 44px; color: #6B5F55; transition: opacity .4s ease; }
+    #lumi-loading .dots span { display: inline-block; width: 8px; height: 8px; margin: 0 4px; border-radius: 50%;
+      background: #B0643F; animation: lumi-dot 1.2s ease-in-out infinite; }
+    #lumi-loading .dots span:nth-child(2) { animation-delay: .2s; }
+    #lumi-loading .dots span:nth-child(3) { animation-delay: .4s; }
+    @keyframes lumi-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    @keyframes lumi-dot { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { #lumi-loading img, #lumi-loading .dots span { animation: none; } }
+    @media (prefers-color-scheme: dark) { #lumi-loading { color: #EFE7DA; } #lumi-loading .tip { color: #C9BDAF; } }
   </style>
 </head>
 <body>
+  <div id="lumi-loading" role="status" aria-live="polite">
+    <img src="lumi_loading.png" alt="">
+    <div class="title" id="lumi-title">Lumi se réveille…</div>
+    <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="tip" id="lumi-tip"></div>
+  </div>
+  <script>
+    (function () {
+      var en = (navigator.language || 'fr').toLowerCase().indexOf('en') === 0;
+      var tips = en ? [
+        "Tip: the four small steps of the day can be done in any order.",
+        "Tip: a day off? Nothing is lost, Lumi keeps the island warm.",
+        "Did you know? The rakoun is the symbol of Guadeloupe's national park.",
+        "Did you know? The kanson wouj is Haiti's national bird.",
+        "Tip: in the evening, Lumi tells a story. Krik? Krak!"
+      ] : [
+        "Astuce : les quatre gestes du jour se font dans l'ordre qui vous va.",
+        "Astuce : un jour sans ? Rien ne se perd, Lumi garde l'îlot au chaud.",
+        "Le saviez-vous ? Le rakoun est le symbole du parc national de la Guadeloupe.",
+        "Le saviez-vous ? Le kanson wouj est l'oiseau emblème d'Haïti.",
+        "Astuce : le soir, Lumi raconte un conte. Krik ? Krak !"
+      ];
+      if (en) document.getElementById('lumi-title').textContent = 'Lumi is waking up…';
+      var i = Math.floor(Math.random() * tips.length);
+      var tip = document.getElementById('lumi-tip');
+      tip.textContent = tips[i];
+      var timer = setInterval(function () {
+        tip.style.opacity = 0;
+        setTimeout(function () { i = (i + 1) % tips.length; tip.textContent = tips[i]; tip.style.opacity = 1; }, 400);
+      }, 3500);
+      window.addEventListener('flutter-first-frame', function () {
+        clearInterval(timer);
+        var el = document.getElementById('lumi-loading');
+        el.style.opacity = 0;
+        setTimeout(function () { el.remove(); }, 500);
+      });
+    })();
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
