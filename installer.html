@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Installer Lumina</title>
+  <link rel="icon" href="favicon.png">
+  <style>
+    :root { --bg:#F4EEE4; --ink:#2A2420; --muted:#6B6058; --accent:#8A4628; --card:#FBF7F1; --line:#E2D8CA; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#1B1714; --ink:#EFE7DA; --muted:#B9AE9F; --accent:#E3A57F; --card:#241F1B; --line:#3A322C; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink);
+      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+    main { max-width: 560px; margin: 0 auto; padding: 28px 16px 48px; }
+    header { text-align:center; }
+    header img { width: 120px; height: auto; }
+    h1 { font: 600 30px/1.2 Georgia, "Cormorant Garamond", serif; margin: 8px 0 6px; }
+    .lead { color: var(--muted); margin: 0 0 24px; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+      padding: 18px 18px 8px; margin: 0 0 16px; }
+    h2 { font-size: 19px; margin: 0 0 8px; }
+    ol { padding-left: 22px; margin: 0 0 12px; }
+    li { margin: 0 0 8px; }
+    .btn { display:block; text-align:center; text-decoration:none; font-weight:600;
+      background: var(--accent); color: var(--bg); border-radius: 999px; padding: 14px 18px; margin: 6px 0 14px; }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
+    .note { color: var(--muted); font-size: 15px; }
+    kbd { font: inherit; font-weight: 600; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="lumi_loading.png" alt="Lumi, la petite lumière de l'app">
+    <h1>Installer Lumina</h1>
+    <p class="lead">Version de test, mise à jour en continu. Vos données restent sur votre téléphone.</p>
+  </header>
+
+  <section>
+    <h2>iPhone et iPad</h2>
+    <ol>
+      <li>Ouvrez cette page dans <kbd>Safari</kbd>.</li>
+      <li>Touchez <kbd>Partager</kbd> (le carré avec une flèche vers le haut).</li>
+      <li>Choisissez <kbd>Sur l'écran d'accueil</kbd>, puis <kbd>Ajouter</kbd>.</li>
+      <li>Lumina s'ouvre ensuite comme une vraie app, en plein écran.</li>
+    </ol>
+    <a class="btn" href="./">Ouvrir Lumina</a>
+  </section>
+
+  <section>
+    <h2>Android</h2>
+    <ol>
+      <li>Téléchargez l'APK ci-dessous.</li>
+      <li>Ouvrez le fichier ; si le téléphone le demande, autorisez l'installation depuis votre navigateur.</li>
+      <li>Touchez <kbd>Installer</kbd>. Pour une nouvelle version, refaites la même chose : vos données sont gardées.</li>
+    </ol>
+    <a class="btn" href="lumina.apk" download>Télécharger l'APK (Android)</a>
+    <p class="note">Autre possibilité : dans Chrome, menu ⋮ puis <kbd>Installer l'application</kbd>.</p>
+  </section>
+
+  <section>
+    <h2>Bon à savoir</h2>
+    <ol>
+      <li>Les nouveautés arrivent toutes seules : fermez puis rouvrez l'app (sur iPhone, quelques minutes peuvent être nécessaires).</li>
+      <li>Sur iPhone, l'app de l'écran d'accueil a ses propres données, séparées de Safari. Pour les transférer : Réglages de l'app → Exporter, puis Importer.</li>
+      <li>Les rappels et les vibrations ne marchent que dans l'APK Android (pas dans la version web).</li>
+    </ol>
+  </section>
+  <p class="note" style="text-align:center">Une application Lumina Mastery</p>
+</main>
+</body>
+</html>
